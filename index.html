@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thy Kingdom Come</title>
+<meta name="description" content="Where did all this come from? A short, honest look at who made the world and how you can know him. Whatever you believe today, this is for you.">
+<meta property="og:title" content="Thy Kingdom Come">
+<meta property="og:description" content="Where did all this come from? A short, honest look at who made the world and how you can know him.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0E1A33">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E1A33'/%3E%3Cpath d='M16 6v20M9 13h14' stroke='%23F2C14E' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* Plan: night sky that turns to daylight as the argument moves from creation to Jesus. Sora for headings, Source Serif 4 for reading. */
+:root{
+  --night:#0E1A33; --night2:#16264A; --night3:#1E3160;
+  --gold:#F2C14E; --amber:#8A5A00;
+  --ink:#1B2438; --muted:#2C3550; --soft:#4A5470;
+  --paper:#F5F7FB; --white:#FFFFFF; --line:#D9DFEC;
+  --display:'Sora',system-ui,sans-serif; --body:'Source Serif 4',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--paper);font-size:19px;line-height:1.65}
+a{color:var(--amber)} a:hover{color:#5E3D00}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:88px 24px;display:flex;flex-direction:column;gap:44px}
+.head{display:flex;flex-direction:column;gap:16px;max-width:760px}
+.eyebrow{font-family:var(--display);font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--amber)}
+.on-dark .eyebrow,.eyebrow.gold{color:var(--gold)}
+h2{font-weight:600;font-size:clamp(30px,5vw,46px);line-height:1.12;color:var(--night)}
+.on-dark h2{color:#fff}
+.lead{font-size:20px;color:var(--muted)}
+.on-dark{background:var(--night2);color:#fff}
+.on-dark p{color:#E6EBF8}
+.row{display:flex;flex-wrap:wrap;gap:24px}
+.col{flex:1 1 320px;min-width:0}
+.card{padding:30px;border-radius:16px;display:flex;flex-direction:column;gap:12px}
+.card h3{font-weight:600;font-size:22px}
+.dark-card{background:var(--night3)} .dark-card h3{color:var(--gold)}
+.light-card{background:var(--white);border:1px solid var(--line)} .light-card h3{color:var(--night)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border-radius:999px;font-family:var(--display);font-weight:600;font-size:16px;text-decoration:none}
+.btn-gold{background:var(--gold);color:var(--night)} .btn-gold:hover{color:var(--night);background:#F7CE6F}
+.btn-line{border:1.5px solid #8FA0CC;color:#fff} .btn-line:hover{color:#fff;border-color:#fff}
+figure{margin:0;padding:6px 0 6px 24px;border-left:4px solid var(--gold);display:flex;flex-direction:column;gap:10px;max-width:760px}
+figure.light{border-left-color:var(--amber)}
+blockquote{margin:0;font-style:italic;font-size:22px;line-height:1.55}
+figcaption{font-family:var(--display);font-weight:600;font-size:14px;color:var(--gold)}
+figure.light figcaption{color:var(--amber)}
+figure.light blockquote{color:var(--ink)}
+.small-quote blockquote{font-size:18px}
+.refs{font-family:var(--display);font-size:15px;line-height:1.7;color:var(--soft)}
+.on-dark .refs{color:#B9C4E2}
+
+/* hero */
+.hero{position:relative;overflow:hidden;color:#fff;background:
+  radial-gradient(1.5px 1.5px at 8% 18%,#fff 60%,transparent 62%),radial-gradient(1px 1px at 22% 62%,#cfd8ee 60%,transparent 62%),
+  radial-gradient(2px 2px at 38% 28%,#fff 60%,transparent 62%),radial-gradient(1px 1px at 55% 78%,#cfd8ee 60%,transparent 62%),
+  radial-gradient(1.5px 1.5px at 71% 22%,#fff 60%,transparent 62%),radial-gradient(1px 1px at 86% 55%,#cfd8ee 60%,transparent 62%),
+  radial-gradient(2px 2px at 47% 12%,#cfd8ee 60%,transparent 62%),linear-gradient(180deg,#0E1A33,#16264A)}
+.moon{position:absolute;top:96px;right:8%;width:72px;height:72px;border-radius:50%;background:#F7EFD2;box-shadow:0 0 60px 18px rgba(247,239,210,.28)}
+.hero .wrap{padding:24px 24px 96px;gap:72px;position:relative}
+nav{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;font-family:var(--display)}
+nav .brand{font-weight:600;font-size:16px;letter-spacing:.04em;color:var(--gold)}
+nav .links{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:15px}
+nav .links a{color:#DCE3F5;text-decoration:none;padding:10px 0} nav .links a:hover{color:#fff}
+.hero-copy{display:flex;flex-direction:column;gap:28px;max-width:760px}
+.hero h1{font-weight:700;font-size:clamp(40px,8vw,80px);line-height:1.04;letter-spacing:-.02em}
+.hero .kicker{font-family:var(--display);font-weight:600;font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.hero p{font-size:22px;line-height:1.6;color:#DCE3F5}
+.cta{display:flex;flex-wrap:wrap;gap:16px}
+
+/* four steps */
+.steps{display:flex;flex-direction:column;gap:16px;max-width:860px}
+details.step{border-radius:16px;background:var(--white);border:1px solid var(--line)}
+details.step summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;padding:24px 28px;min-height:48px;border-radius:16px}
+details.step summary::-webkit-details-marker{display:none}
+.num{font-family:var(--display);font-weight:700;font-size:40px;line-height:1;color:var(--amber)}
+.step-text{flex:1 1 240px;min-width:0}
+.step-title{display:block;font-family:var(--display);font-weight:600;font-size:20px;color:var(--night)}
+.step-sub{display:block;margin-top:6px;font-size:18px;line-height:1.55;color:var(--muted)}
+details.step summary::after{content:"Read more";font-family:var(--display);font-weight:600;font-size:14px;color:var(--amber)}
+details.step[open] summary::after{content:"Close"}
+.step-body{padding:4px 28px 32px;display:flex;flex-direction:column;gap:20px}
+.step-body p{color:var(--ink)}
+
+/* prayer */
+details.prayer summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border-radius:999px;background:var(--gold);color:var(--night);font-family:var(--display);font-weight:600;font-size:16px}
+details.prayer summary::-webkit-details-marker{display:none}
+details.prayer summary::before{content:"Show me a simple prayer"}
+details.prayer[open] summary::before{content:"Hide the prayer"}
+.prayer-text{margin-top:20px;padding:28px 32px;border-radius:16px;background:var(--night);border:1px solid #3A4F86;font-size:21px;line-height:1.7;font-style:italic;color:#fff;max-width:760px}
+.promise{padding:28px 32px;border-radius:16px;border-left:4px solid var(--gold);background:rgba(255,255,255,.07);display:flex;flex-direction:column;gap:14px;max-width:760px}
+.promise .big{font-size:22px;line-height:1.6;color:#fff}
+.ask{background:radial-gradient(120% 70% at 50% 120%,rgba(242,193,78,.35),transparent 60%),var(--night2)}
+
+footer{background:var(--night);color:#B9C4E2}
+footer .in{max-width:1080px;margin:0 auto;padding:40px 24px;display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:baseline}
+footer .brand{font-family:var(--display);font-weight:600;font-size:16px;color:var(--gold)}
+footer .verse{font-size:17px;font-style:italic}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="moon" aria-hidden="true"></div>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <div class="brand">Matthew 6:10</div>
+      <div class="links">
+        <a href="#evidence">Look around</a>
+        <a href="#ending">The ending</a>
+        <a href="#jesus">Why Jesus</a>
+        <a href="#gospel">The good news</a>
+        <a href="#ask">Ask</a>
+      </div>
+    </nav>
+    <div class="hero-copy">
+      <div class="kicker">Thy Kingdom Come</div>
+      <h1>Where did all this come from?</h1>
+      <p>The sun, the stars, gravity, your own life. None of it appeared by itself. Whatever you believe today, a religion, no religion, or you're not sure, here is a short, honest look at who is behind it and how you can know him.</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="#evidence">See the evidence</a>
+        <a class="btn btn-line" href="#ask">Ask Jesus yourself</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section id="evidence" class="on-dark">
+  <div class="wrap" style="padding-top:80px;padding-bottom:80px;gap:48px">
+    <div class="head">
+      <div class="eyebrow">Look around</div>
+      <h2>We are all looking at the same sky</h2>
+    </div>
+    <div class="row">
+      <div class="card dark-card col">
+        <h3>If you follow a religion</h3>
+        <p>Whatever your religion is, we agree on this much: there is a higher power. Start from there, because that is where we already meet.</p>
+      </div>
+      <div class="card dark-card col">
+        <h3>If you are agnostic or atheist</h3>
+        <p>Look around. Night follows day. The moon and the stars keep their paths. Gravity holds everything in place. Order like this does not appear by itself. Something created it.</p>
+      </div>
+    </div>
+    <div class="row" style="gap:24px 48px">
+      <div class="col" style="display:flex;flex-direction:column;gap:10px">
+        <h3 style="font-weight:600;font-size:20px">The things you can see</h3>
+        <p>The sun, the moon, the stars, the seasons, the pull of gravity. All of it runs in order.</p>
+      </div>
+      <div class="col" style="display:flex;flex-direction:column;gap:10px">
+        <h3 style="font-weight:600;font-size:20px">The things you can't</h3>
+        <p>The moment that felt like you had lived it before. Miracles. Things nobody can explain. Each one points the same way: there is something higher than us.</p>
+      </div>
+    </div>
+    <figure>
+      <blockquote>For the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made, even his eternal power and Godhead; so that they are without excuse.</blockquote>
+      <figcaption>Romans 1:20 (KJV)</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="ending">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">The ending</div>
+      <h2>Every religion has an ending to the story</h2>
+      <p class="lead">Open the sacred texts of the world and you will find the same thing: history is going somewhere. The details differ, but the direction is the same. This world does not simply go on forever.</p>
+    </div>
+    <div class="row" style="gap:20px">
+      <div class="card light-card col" style="flex-basis:220px;padding:24px;gap:8px"><h3 style="font-size:18px">Hinduism</h3><p style="font-size:17px;line-height:1.6;color:var(--muted)">The present age, Kali Yuga, closes and the great cycle of ages turns, with Kalki expected at the end.</p></div>
+      <div class="card light-card col" style="flex-basis:220px;padding:24px;gap:8px"><h3 style="font-size:18px">Islam</h3><p style="font-size:17px;line-height:1.6;color:var(--muted)">A final Day of Judgment, Yawm al-Qiyamah, when every person is raised and held to account.</p></div>
+      <div class="card light-card col" style="flex-basis:220px;padding:24px;gap:8px"><h3 style="font-size:18px">Judaism</h3><p style="font-size:17px;line-height:1.6;color:var(--muted)">A promised Messiah and a coming age when the world is restored.</p></div>
+      <div class="card light-card col" style="flex-basis:220px;padding:24px;gap:8px"><h3 style="font-size:18px">Buddhism</h3><p style="font-size:17px;line-height:1.6;color:var(--muted)">Ages of the world rise and fall, and a future Buddha, Maitreya, is still to come.</p></div>
+    </div>
+    <div class="row">
+      <div class="card col" style="flex-basis:420px;padding:36px;border-radius:20px;background:var(--night);color:#fff">
+        <h3 style="font-weight:600;font-size:clamp(22px,3.5vw,30px);line-height:1.2;color:var(--gold)">The Christian ending: the King returns</h3>
+        <p style="color:#E6EBF8">As Christians, we believe Jesus is coming back to the world as King, to take to himself those who are his.</p>
+        <figure class="small-quote">
+          <blockquote>And if I go and prepare a place for you, I will come again, and receive you unto myself; that where I am, there ye may be also.</blockquote>
+          <figcaption>John 14:3 (KJV)</figcaption>
+        </figure>
+        <p class="refs" style="color:#B9C4E2">Read more: Acts 1:11, 1 Thessalonians 4:16-17, Revelation 19:11-16.</p>
+      </div>
+      <div class="card light-card col" style="flex-basis:420px;padding:36px;border-radius:20px">
+        <h3 style="font-weight:600;font-size:clamp(22px,3.5vw,30px);line-height:1.2">Who is saved?</h3>
+        <p style="color:var(--muted)">We believe those who will be saved are all who put their complete hope and trust in Christ Jesus.</p>
+        <figure class="small-quote light">
+          <blockquote>For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.</blockquote>
+          <figcaption>John 3:16 (KJV)</figcaption>
+        </figure>
+        <p class="refs">Read more: Acts 4:12, Romans 10:9-13, Ephesians 2:8-9.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="jesus" style="background:var(--white);border-top:1px solid var(--line)">
+  <div class="wrap" style="gap:40px">
+    <div class="head">
+      <div class="eyebrow">Why Jesus</div>
+      <h2>The better question is: why not Jesus?</h2>
+      <p class="lead">There is a lot I could say, and what helps would be different for each person reading. Words will not settle this. So here is a simpler test.</p>
+    </div>
+    <div style="padding:40px;border-radius:20px;background:var(--night);color:#fff;display:flex;flex-direction:column;gap:16px;max-width:820px">
+      <div style="font-family:var(--display);font-weight:600;font-size:clamp(26px,4.5vw,40px);line-height:1.2;color:var(--gold);text-wrap:balance">Jesus, if you are real, let me know.</div>
+      <p style="color:#E6EBF8">Say it sincerely. If he is real, he will reveal himself to you. No amount of my words can do that. You will see it for yourself.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gospel" style="border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">The good news</div>
+      <h2>God did for you what you could not do for yourself</h2>
+      <p class="lead">Good news means something has already been done for you. Here it is in three lines. Then four steps show you how to make it yours.</p>
+    </div>
+    <div class="row" style="gap:20px">
+      <div class="card light-card col" style="flex-basis:280px;padding:28px;gap:10px"><div class="eyebrow">The problem</div><p style="font-size:19px;line-height:1.6">Something is broken in us. No matter how hard we try, we fall short, and that separates us from God.</p><span class="refs" style="font-size:14px">Romans 3:23</span></div>
+      <div class="card light-card col" style="flex-basis:280px;padding:28px;gap:10px"><div class="eyebrow">The rescue</div><p style="font-size:19px;line-height:1.6">Jesus, God in human flesh, lived without sin, died in our place, and rose again on the third day.</p><span class="refs" style="font-size:14px">1 Corinthians 15:3-4</span></div>
+      <div class="card light-card col" style="flex-basis:280px;padding:28px;gap:10px"><div class="eyebrow">The gift</div><p style="font-size:19px;line-height:1.6">Forgiveness and eternal life are a free gift. You receive it by trusting him, not by earning it.</p><span class="refs" style="font-size:14px">Romans 6:23</span></div>
+    </div>
+    <figure class="light">
+      <blockquote style="font-size:21px">For by grace are ye saved through faith; and that not of yourselves: it is the gift of God: not of works, lest any man should boast.</blockquote>
+      <figcaption>Ephesians 2:8-9 (KJV)</figcaption>
+    </figure>
+    <div style="display:flex;flex-direction:column;gap:10px;max-width:760px">
+      <h3 style="font-weight:600;font-size:clamp(24px,3.5vw,32px);line-height:1.2;color:var(--night)">How to make it yours</h3>
+      <p style="color:var(--muted)">The good news is never about how we can measure up or become better people. It starts with four steps, in this order. Tap each one to open it.</p>
+    </div>
+
+    <div class="steps">
+      <details class="step">
+        <summary><span class="num">1</span><span class="step-text"><span class="step-title">I can't measure up</span><span class="step-sub">I acknowledge that no matter what I do, I cannot meet the standard on my own.</span></span></summary>
+        <div class="step-body">
+          <p>If I try to live a morally upright life, I will still make mistakes.</p>
+          <figure class="light small-quote"><blockquote>For there is not a just man upon earth, that doeth good, and sinneth not.</blockquote><figcaption>Ecclesiastes 7:20 (KJV)</figcaption></figure>
+          <figure class="light small-quote"><blockquote>For all have sinned, and come short of the glory of God.</blockquote><figcaption>Romans 3:23 (KJV)</figcaption></figure>
+          <p>Something broke in humanity at the very beginning. We are fallen, so the system was never going to let any of us win on our own. There is something broken in man.</p>
+          <figure class="light small-quote"><blockquote>Wherefore, as by one man sin entered into the world, and death by sin; and so death passed upon all men, for that all have sinned.</blockquote><figcaption>Romans 5:12 (KJV)</figcaption></figure>
+          <p class="refs">Read more: Genesis 3, Romans 3:10-12, Isaiah 64:6.</p>
+        </div>
+      </details>
+      <details class="step">
+        <summary><span class="num">2</span><span class="step-text"><span class="step-title">I trust the cross</span><span class="step-sub">I acknowledge the work Jesus did on the cross. He did what I could not do.</span></span></summary>
+        <div class="step-body">
+          <p>Then the man Jesus, spoken about through the ages, came. He is God in flesh: fully divine, and fully human.</p>
+          <figure class="light small-quote"><blockquote>And the Word was made flesh, and dwelt among us.</blockquote><figcaption>John 1:14 (KJV)</figcaption></figure>
+          <p>He is sinless, and he died freely and willingly for my sins.</p>
+          <figure class="light small-quote"><blockquote>For he hath made him to be sin for us, who knew no sin; that we might be made the righteousness of God in him.</blockquote><figcaption>2 Corinthians 5:21 (KJV)</figcaption></figure>
+          <p>He took my place on the cross. He took my death, to restore the broken relationship between man and God, and he succeeded.</p>
+          <figure class="light small-quote"><blockquote>But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us.</blockquote><figcaption>Romans 5:8 (KJV)</figcaption></figure>
+          <p>Now there is hope for every person who can believe and trust in this gift.</p>
+          <p class="refs">Read more: Isaiah 53, John 10:17-18, Ephesians 2:8-9.</p>
+        </div>
+      </details>
+      <details class="step">
+        <summary><span class="num">3</span><span class="step-text"><span class="step-title">I submit my life</span><span class="step-sub">The least I can do after such a gift is submit myself and work toward holiness and sanctification, until the day I die.</span></span></summary>
+        <div class="step-body">
+          <figure class="light small-quote"><blockquote>But as he which hath called you is holy, so be ye holy in all manner of conversation; because it is written, Be ye holy; for I am holy.</blockquote><figcaption>1 Peter 1:15-16 (KJV)</figcaption></figure>
+        </div>
+      </details>
+      <details class="step">
+        <summary><span class="num">4</span><span class="step-text"><span class="step-title">I tell others</span><span class="step-sub">I let everyone who doesn't know what I have enjoyed get to know it too.</span></span></summary>
+        <div class="step-body">
+          <figure class="light small-quote"><blockquote>Go ye therefore, and teach all nations.</blockquote><figcaption>Matthew 28:19 (KJV)</figcaption></figure>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="ask" class="on-dark ask">
+  <div class="wrap" style="gap:40px">
+    <div class="head">
+      <div class="eyebrow">Ask</div>
+      <h2>Ask him yourself</h2>
+      <p class="lead" style="color:#E6EBF8">You do not need the right words. If you want a place to start, here is a simple prayer.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;align-items:flex-start;gap:24px">
+      <details class="prayer">
+        <summary aria-label="Show or hide a simple prayer"></summary>
+        <div class="prayer-text">Jesus, if you are real, let me know. I can't measure up on my own. I trust the work you did on the cross. Show me who you are, and I will follow.</div>
+      </details>
+      <div class="promise">
+        <div class="eyebrow gold">My promise to you</div>
+        <p class="big">If you say those words, even carelessly, Jesus is able to meet you right where you are. He is that eager to make himself known to you.</p>
+        <figure class="small-quote" style="padding:0;border:0;max-width:none">
+          <blockquote style="color:#E6EBF8">Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me.</blockquote>
+          <figcaption>Revelation 3:20 (KJV)</figcaption>
+        </figure>
+      </div>
+      <div class="card dark-card" style="max-width:760px;padding:28px;gap:10px">
+        <h3 style="font-size:20px">Already know him?</h3>
+        <p style="font-size:18px;line-height:1.6">Step four is for you. Send this page to someone who has not heard this yet.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="in">
+    <div class="brand">Matthew 6:10</div>
+    <div class="verse">Thy kingdom come. Thy will be done on earth, as it is in heaven.</div>
+  </div>
+</footer>
+
+</body>
+</html>
